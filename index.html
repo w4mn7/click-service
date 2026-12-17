@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Click Service | خدماتك الرقمية بضغطة واحدة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#b86894;--pink2:#f5e4ed;--ink:#29252b;--muted:#77717a;--bg:#fcfafb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Kufi Arabic",sans-serif;line-height:1.9}
+header{position:sticky;top:0;background:#ffffffeb;backdrop-filter:blur(12px);border-bottom:1px solid #eee;z-index:5}
+nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font:700 22px Poppins;color:var(--pink);direction:ltr}.logo span{color:var(--ink)}
+nav a{color:var(--muted);text-decoration:none;margin-inline:9px;font-size:13px}
+.wrap{max-width:1120px;margin:auto;padding:45px 22px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;padding-top:70px;padding-bottom:70px}
+.tag{display:inline-block;background:#e5f4e9;color:#3d8056;padding:4px 15px;border-radius:30px;font-size:12px}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.5;margin:16px 0}h1 em{color:var(--pink);font-style:normal}
+p{color:var(--muted)}.btn{display:inline-block;background:var(--pink);color:white;border:0;padding:13px 24px;border-radius:14px;text-decoration:none;font:600 14px "Noto Kufi Arabic";cursor:pointer}
+.visual{background:linear-gradient(145deg,#f4dce8,#fff 60%,#ead8e1);border-radius:34px;min-height:320px;padding:35px;display:grid;place-items:center;box-shadow:0 20px 60px #b868941c}
+.visual .mock{background:white;border-radius:22px;padding:28px;width:90%;box-shadow:0 15px 35px #7a53651c;text-align:center}
+.visual .mock strong{font:700 27px Poppins;color:var(--pink);direction:ltr;display:block}
+.section-title{text-align:center;margin-bottom:28px}.section-title h2{margin-bottom:4px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{background:white;border:1px solid #f0e7ed;border-radius:22px;padding:22px;box-shadow:0 8px 30px #33202a08}
+.card .ico{font-size:27px}.card h3{margin:8px 0}.price{color:var(--pink);font-weight:700}
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:20px}
+.filters button{border:1px solid #ead7e1;background:white;border-radius:30px;padding:8px 17px;font:13px "Noto Kufi Arabic";cursor:pointer}
+.filters button.active{background:var(--pink);color:white}
+form{max-width:720px;margin:auto;background:white;padding:28px;border-radius:24px;border:1px solid #eee}
+label{display:block;font-size:13px;margin:12px 0 5px}input,select,textarea{width:100%;padding:13px;border:1px solid #e8dfe4;border-radius:12px;font:14px "Noto Kufi Arabic";background:#fff}
+textarea{min-height:110px}.note{font-size:12px}.success{display:none;background:#e8f6ed;padding:14px;border-radius:12px;color:#286b42;margin-top:15px}
+footer{background:#29252b;color:#fff;margin-top:45px;padding:35px 22px;text-align:center}footer p{color:#d8cdd4}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}.cards{grid-template-columns:1fr 1fr}nav .links{display:none}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.wrap{padding-inline:17px}}
+</style></head>
+<body>
+<header><nav><div class="logo">CLICK <span>SERVICE</span></div><div class="links"><a href="#services">الخدمات</a><a href="#about">من نحن</a><a href="#request">اطلب خدمة</a></div><a class="btn" href="#request">ابدأ الآن</a></nav></header>
+<main>
+<section class="wrap hero" id="about"><div><span class="tag">مشروع خدمات رقمية</span><h1>كل ما تحتاجه رقمياً،<br><em>بضغطة واحدة.</em></h1><p>Click Service تجمع لك خدمات التصميم والكتابة والتنسيق وصناعة المحتوى في مكان واحد، بتجربة سهلة وواضحة من الطلب حتى الاستلام.</p><a class="btn" href="#services">اكتشف الخدمات</a></div>
+<div class="visual"><div class="mock"><strong>CLICK SERVICE</strong><h2>خدماتك… ببساطة</h2><p>تصميم • كتابة • عروض • محتوى</p><div style="font-size:55px">✦</div></div></div></section>
+<section class="wrap" id="services"><div class="section-title"><h2>خدماتنا</h2><p>اختر الخدمة التي تناسب احتياجك</p></div>
+<div class="filters"><button class="active" data-filter="all">الكل</button><button data-filter="design">التصميم</button><button data-filter="writing">الكتابة</button><button data-filter="business">المشاريع</button></div>
+<div class="cards" id="cards">
+<article class="card" data-type="design"><div class="ico">🎨</div><h3>تصميم منشورات</h3><p>تصاميم إعلانية وبطاقات وقوائم أسعار بهوية متناسقة.</p><div class="price">15–30 د.ل. · سعر استرشادي</div></article>
+<article class="card" data-type="writing"><div class="ico">📝</div><h3>السيرة الذاتية</h3><p>تنسيق سيرة ذاتية واضحة ومرتبة تناسب التقديم للوظائف.</p><div class="price">25–45 د.ل. · سعر استرشادي</div></article>
+<article class="card" data-type="business"><div class="ico">📊</div><h3>عروض تقديمية</h3><p>ترتيب الأفكار في عرض بصري منظم وسهل القراءة.</p><div class="price">35–70 د.ل. · سعر استرشادي</div></article>
+<article class="card" data-type="writing"><div class="ico">📄</div><h3>تنسيق الملفات</h3><p>تنسيق المستندات والعناوين والجداول بشكل احترافي.</p><div class="price">10–25 د.ل. · سعر استرشادي</div></article>
+<article class="card" data-type="design"><div class="ico">📱</div><h3>محتوى التواصل</h3><p>أفكار منشورات ونصوص قصيرة وتقويم نشر مبسط.</p><div class="price">حسب الباقة</div></article>
+<article class="card" data-type="business"><div class="ico">💻</div><h3>صفحة تعريفية</h3><p>صفحة بسيطة تعرض مشروعك وطرق التواصل والخدمات.</p><div class="price">بعد تحديد المتطلبات</div></article>
+</div></section>
+<section class="wrap"><div class="section-title"><h2>كيف نعمل؟</h2><p>ثلاث خطوات واضحة</p></div><div class="cards"><div class="card"><div class="ico">①</div><h3>اختر الخدمة</h3><p>اطلع على وصف الخدمة وحدد ما تحتاجه.</p></div><div class="card"><div class="ico">②</div><h3>أرسل طلبك</h3><p>اكتب التفاصيل والموعد المطلوب وسنتواصل معك لتأكيدها.</p></div><div class="card"><div class="ico">③</div><h3>استلم عملك</h3><p>تتم مراجعة العمل وتسليمه وفق الاتفاق.</p></div></div></section>
+<section class="wrap" id="request"><div class="section-title"><h2>اطلب خدمتك</h2><p>املأ النموذج التجريبي وسنظهر لك تأكيداً محلياً</p></div>
+<form id="requestForm"><label>الاسم</label><input required name="name" placeholder="اكتب اسمك"><label>البريد أو وسيلة التواصل</label><input required name="contact" placeholder="رقم هاتف أو بريد إلكتروني"><label>الخدمة المطلوبة</label><select name="service" required><option value="">اختر الخدمة</option><option>تصميم منشورات</option><option>السيرة الذاتية</option><option>عرض تقديمي</option><option>تنسيق ملفات</option><option>محتوى التواصل</option><option>صفحة تعريفية</option></select><label>تفاصيل الطلب</label><textarea name="details" placeholder="اشرح ما تحتاجه باختصار"></textarea><button class="btn" type="submit">إرسال الطلب التجريبي</button><div class="success" id="success">تم تسجيل الطلب داخل هذه الصفحة التجريبية. هذه النسخة لا ترسل البيانات إلى خادم أو إلى فريق حقيقي بعد.</div><p class="note">ملاحظة: الأسعار المعروضة استرشادية، ويؤكد السعر والموعد بعد مراجعة تفاصيل الطلب.</p></form></section>
+</main><footer><div class="logo" style="color:#f0b9d3">CLICK SERVICE</div><p>خدماتك الرقمية بضغطة واحدة</p><small>مشروع تجريبي تعريفي · إعداد: ريماس ناصر العلوي - حلاء علي - ايلاف عبدالفتاح - شهد كامل · 2026</small></footer>
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.card[data-type]').forEach(c=>c.style.display=(b.dataset.filter==='all'||c.dataset.type===b.dataset.filter)?'block':'none')}));
+document.getElementById('requestForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('success').style.display='block';});
+</script></body></html>
